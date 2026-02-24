@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud</title>
+
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+    <div class="w-75 mx-auto">
+        <div class="  bg-body-secondary text-center p-3 m-5">
+        <div class="container">
+            <h1>
+                Crud Operations
+            </h1>
+            <div class="mb-3">
+                <input oninput="validateName()" type="text" class="form-control p-3" id="productName" placeholder="Product Name">
+                <p id="alertMsg" class="alert alert-danger d-none mt-1">Name must start with capital letter , more than two letters</p>
+            </div>
+            <div class="mb-3">
+                <input type="text" class="form-control p-3" id="productPrice" placeholder="Product Price">
+            </div>
+            <div class="mb-3">
+                <input type="text" class="form-control p-3" id="productCategory" placeholder="Product Category">
+            </div>
+            <div class="mb-3">
+                
+                <textarea class="form-control" id="productDescription" rows="3" placeholder="Product Description"></textarea>
+            </div>
+            <div class="mb-3">
+                <input type="file" class="form-control p-3" id="productImage" placeholder="Product Image">
+            </div>
+            <button onclick="addProduct()" type="button" class="btn btn-dark">Add Product</button>
+        </div>
+
+    </div>
+        <div class="m-4 w-50 mx-auto">
+                <input oninput="searchProd()" type="search" class="form-control p-2" id="searchProduct" placeholder="search....">
+            </div>
+    <div id="rowData" class="row g-5 mx-auto">
+        
+
+        
+
+    </div>
+    </div>
+
+<script src="js/script.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
